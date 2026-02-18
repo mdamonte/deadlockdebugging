@@ -1,3 +1,3 @@
-module github.com/mdamonte/deadlockdebugging
+module deadlockdebugging
 
-go 1.22.12
+go 1.26
